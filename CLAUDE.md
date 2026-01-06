@@ -5,9 +5,9 @@
 ## 기술 스택
 
 - **언어**: Go 1.24
-- **웹 프레임워크**: Gin
+- **웹 프레임워크**: net/http (표준 라이브러리)
 - **데이터베이스**: PostgreSQL (pgx/v5), Redis (go-redis/v9)
-- **인증**: JWT, OAuth2 (Google, Discord)
+- **인증**: JWT (golang-jwt/jwt/v5), OAuth2 (Google, Discord)
 - **테스트**: testing + testify
 
 ## 아키텍처
@@ -42,4 +42,5 @@ go run cmd/server/main.go                # 서버 실행
 ## 구현 진행 상황
 
 - [x] Phase 1-3: Domain, Infrastructure, Application Layer
-- [ ] Phase 4-7: Interface, WebSocket, Game Engine, E2E Testing
+- [x] Phase 4: Interface Layer (HTTP Handlers, Middleware, Router)
+- [ ] Phase 5-7: WebSocket, Game Engine, E2E Testing

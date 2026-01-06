@@ -27,20 +27,22 @@ var (
 
 // User errors
 var (
-	ErrUserNotFound   = errors.New("user not found")
-	ErrUserInactive   = errors.New("user is inactive")
-	ErrUserBanned     = errors.New("user is banned")
-	ErrDuplicateUser  = errors.New("user already exists")
+	ErrUserNotFound          = errors.New("user not found")
+	ErrUserInactive          = errors.New("user is inactive")
+	ErrUserBanned            = errors.New("user is banned")
+	ErrDuplicateUser         = errors.New("user already exists")
+	ErrNicknameAlreadyExists = errors.New("nickname already exists")
 )
 
 // Auth errors
 var (
-	ErrInvalidToken      = errors.New("invalid token")
-	ErrTokenExpired      = errors.New("token expired")
-	ErrSessionExpired    = errors.New("session expired")
-	ErrUnauthorized      = errors.New("unauthorized")
+	ErrInvalidToken       = errors.New("invalid token")
+	ErrTokenExpired       = errors.New("token expired")
+	ErrTokenBlacklisted   = errors.New("token has been revoked")
+	ErrSessionExpired     = errors.New("session expired")
+	ErrUnauthorized       = errors.New("unauthorized")
 	ErrInvalidCredentials = errors.New("invalid credentials")
-	ErrOAuthFailed       = errors.New("OAuth authentication failed")
+	ErrOAuthFailed        = errors.New("OAuth authentication failed")
 )
 
 // Game errors
